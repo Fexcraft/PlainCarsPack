@@ -151,6 +151,25 @@
                 "gep:seat_set": 2,
                 "plaincars:1201_cargo_box": 1
             }
+        },
+        "cargo_tank": {
+            "name": "Factor White - Cargo Tank",
+            "scale": 0.5,
+            "colors": {
+                "primary": "ffffff"
+            },
+            "parts": {
+                "vehicle:cargo": "plaincars:1201_cargo_tank"
+            },
+            "recipe": {
+                "gep:chassis_truck": 1,
+                "gep:door_set": 2,
+                "gep:chassis_components": 1,
+                "gep:lights_set": 2,
+                "gep:electric_components": 3,
+                "gep:seat_set": 2,
+                "plaincars:1201_cargo_tank": 1
+            }
         }
     }, 
     "LiftingPoints": { 
