@@ -1,0 +1,17 @@
+{ 
+    "ID": "1201_cargo_tank", 
+    "Name": "1201 Cargo Tank", 
+    "Addon": "plaincars",
+    "Model": "plaincars:models/part/1201_cargo_tank.fmf",
+    "ModelData": {
+        "Programs": [
+            "tank fvtm:rgb_channel cargo"
+        ]
+    },
+    "Textures": [
+        "Default;plaincars:textures/part/1201_cargo_tank.png"
+    ],
+    "Category": [
+        "cargo"
+    ]
+}
