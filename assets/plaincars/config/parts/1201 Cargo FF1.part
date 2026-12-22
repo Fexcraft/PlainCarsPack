@@ -1,0 +1,51 @@
+{ 
+    "ID": "1201_cargo_ff1", 
+    "Name": "1201 Cargo FF1", 
+    "Addon": "plaincars",
+    "Model": "plaincars:models/part/1201_cargo_ff1.bob",
+    "ModelData": {
+        "Programs": [
+            "em_lights_0 fvtm:attribute_signal_lights em_lights 1"
+            "em_lights_1 fvtm:attribute_signal_lights em_lights 3"
+            "primary fvtm:rgb_channel primary"
+            "secondary fvtm:rgb_channel secondary"
+            "tools_left fvtm:rgb_channel cargo"
+            "tools_right fvtm:rgb_channel cargo"
+            "tools_left fvtm:attribute_visible tools_left"
+            "tools_right fvtm:attribute_visible tools_right"
+        ]
+    },
+    "Textures": [
+        "Default;plaincars:textures/part/1201_cargo_ff1.png"
+        "Feuerwehr;plaincars:textures/part/1201_cargo_fw1.png"
+    ],
+    "Category": [
+        "cargo"
+    ],
+    "Attributes": {
+        "em_lights": {
+            "type": "boolean",
+            "access": [
+                "driver",
+                "pass_left",
+                "pass_right"
+            ]
+        },
+        "tools_left": {
+            "type": "boolean",
+            "access": [
+                "driver",
+                "pass_left",
+                "pass_right"
+            ]
+        },
+        "tools_right": {
+            "type": "boolean",
+            "access": [
+                "driver",
+                "pass_left",
+                "pass_right"
+            ]
+        }
+    }
+}
