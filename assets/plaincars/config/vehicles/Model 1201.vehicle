@@ -70,10 +70,10 @@
     }, 
     "ColorChannels": { 
         "primary": "#ffffff", 
-        "secondary": "#3021b", 
+        "secondary": "#ffffff",
         "interior": "#3d1f12", 
         "seats": "#4a4659", 
-        "cargo": "#211d91"
+        "cargo": "#ffffff"
     }, 
     "Textures": [ 
         "Default;plaincars:textures/vehicle/1201.png"
@@ -169,6 +169,27 @@
                 "gep:electric_components": 3,
                 "gep:seat_set": 2,
                 "plaincars:1201_cargo_tank": 1
+            }
+        },
+        "cargo_ff1": {
+            "name": "EM - Fire, Red",
+            "scale": 0.5,
+            "colors": {
+                "primary": "cd1e1e"
+                "secondary": "cdcdcd"
+                "cargo": "cdcdcd"
+            },
+            "parts": {
+                "vehicle:cargo": "plaincars:1201_cargo_ff1"
+            },
+            "recipe": {
+                "gep:chassis_truck": 1,
+                "gep:door_set": 2,
+                "gep:chassis_components": 1,
+                "gep:lights_set": 2,
+                "gep:electric_components": 3,
+                "gep:seat_set": 2,
+                "plaincars:1201_cargo_ff1": 1
             }
         }
     }, 
