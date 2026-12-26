@@ -47,5 +47,13 @@
                 "pass_right"
             ]
         }
+    },
+    "Functions": {
+        "fvtm:inventory": {
+            "type": "fluid",
+            "capacity": 30000,
+            "access": [ "external", "driver", "pass_left", "pass_right" ],
+            "scale": 2
+        }
     }
 }
