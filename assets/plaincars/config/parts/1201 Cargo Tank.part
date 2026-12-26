@@ -1,17 +1,25 @@
 { 
     "ID": "1201_cargo_tank", 
     "Name": "1201 Cargo Tank", 
-    "Addon": "plaincars",
-    "Model": "plaincars:models/part/1201_cargo_tank.fmf",
-    "ModelData": {
-        "Programs": [
+    "Addon": "plaincars", 
+    "Model": "plaincars:models/part/1201_cargo_tank.fmf", 
+    "ModelData": { 
+        "Programs": [ 
             "tank fvtm:rgb_channel cargo"
         ]
-    },
-    "Textures": [
+    }, 
+    "Textures": [ 
         "Default;plaincars:textures/part/1201_cargo_tank.png"
-    ],
-    "Category": [
+    ], 
+    "Category": [ 
         "cargo"
-    ]
+    ], 
+    "Functions": { 
+        "fvtm:inventory": {
+            "type": "fluid",
+            "capacity": 30000,
+            "access": [ "external", "driver", "pass_left", "pass_right" ],
+            "scale": 2
+        }
+    }
 }
